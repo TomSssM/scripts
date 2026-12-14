@@ -7,10 +7,10 @@ mkdir "${SCRIPT_DIR}/files" && \
 cd "${DRIVE}" && \
 mkdir './WORK_IN_PROGRESS' && \
 cd './WORK_IN_PROGRESS' && \
-mkdir -p './TV' && \
-mv '../The Holidays DVD' './TV/Cartoons' && \
+mkdir -p './TV/Cartoons' && \
+mv '../The Holidays DVD' './TV/Cartoons/DVD' && \
 find './TV' -type f >> "${SCRIPT_DIR}/files/files.txt" && \
-mv './TV/Cartoons' '../The Holidays DVD' && \
+mv './TV/Cartoons/DVD' '../The Holidays DVD' && \
 cd '..' && \
 rm -r './WORK_IN_PROGRESS' && \
 cd "${CHECKSUMS_DIR}" && \
